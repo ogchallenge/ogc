@@ -36,7 +36,7 @@
     </div>
 
     <script>
-        const AVAILABLE_YEARS = ['2024', '2025'];
+        const AVAILABLE_YEARS = ['2024', '2025', '2026'];
         const ALL_YEARS = ['2024', '2025', '2026'];
         const SUPPORTED_LANGS = ['ko', 'en'];
 
@@ -77,6 +77,16 @@
             document.querySelectorAll('.lang-toggle-btn').forEach((button) => {
                 button.classList.toggle('is-active', button.dataset.lang === lang);
             });
+            // 연도 페이지가 언어 동기화 기능을 가지고 있으면 새로고침 없이 현재 페이지에서 언어만 바꿈
+            try {
+                const frameWindow = document.getElementById('contentFrame').contentWindow;
+                if (frameWindow && typeof frameWindow.syncLangFromStorage === 'function') {
+                    frameWindow.syncLangFromStorage();
+                    return;
+                }
+            } catch (e) {
+                // 접근할 수 없으면 아래처럼 다시 불러옴
+            }
             const currentYear = getCurrentYear();
             loadYear(currentYear);
         }

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "year": "2026",
+  "updated_at": "2026-12-11T06:38:21.985749+00:00",
+  "files": {
+    "instances/test/final_test.zip": {
+      "version": "1.0.0",
+      "sha256": "3022068609076c5e6b698e2cd3f038150654546583f47952144fea304912adbc",
+      "asset": "2026_instances_test_final_test_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_instances_test_final_test_v1.0.0.zip"
+    },
+    "instances/test/preliminary_test.zip": {
+      "version": "1.0.0",
+      "sha256": "103fb42c7c039f498bc7945f1e8c23e567c423275ed977c8e3cf80d75463d60a",
+      "asset": "2026_instances_test_preliminary_test_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_instances_test_preliminary_test_v1.0.0.zip"
+    },
+    "instances/train/final_train.zip": {
+      "version": "1.0.0",
+      "sha256": "f7d5353a487d26802d69bf74ccec96a0037ef5ee7fb62354d7332ca50f2b1475",
+      "asset": "2026_instances_train_final_train_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_instances_train_final_train_v1.0.0.zip"
+    },
+    "instances/train/preliminary_train_set1.zip": {
+      "version": "1.0.0",
+      "sha256": "b9a5790f3ef04edfeec1631531a65f56687e166e11fc10141a74c5f893790aee",
+      "asset": "2026_instances_train_preliminary_train_set1_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_instances_train_preliminary_train_set1_v1.0.0.zip"
+    },
+    "instances/train/preliminary_train_set2.zip": {
+      "version": "1.0.0",
+      "sha256": "dbe2245bb18b2a5df8bff33d24e65ce137fd21e7cc5579921c11c293d8994bf3",
+      "asset": "2026_instances_train_preliminary_train_set2_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_instances_train_preliminary_train_set2_v1.0.0.zip"
+    }
+  }
+}
