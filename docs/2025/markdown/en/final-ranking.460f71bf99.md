@@ -81,7 +81,7 @@
 </div>
 
 - [임시개발 Slides](slides/임시개발_slides.pdf)
-- [임시개발 Algorithm Code](algorithms/임시개발.zip)
+- [임시개발 Algorithm Code](https://github.com/ogchallenge/ogc/releases/download/ogc-2025-assets/2025_algorithms_uc784uc2dcuac1cubc1c_v1.0.0.zip)
 
 ## 12HUB2
 
@@ -149,7 +149,7 @@
 </div>
 
 - [적재적소 Slides](slides/적재적소_slides.pdf)
-- [적재적소 Algorithm Code](algorithms/적재적소.zip)
+- [적재적소 Algorithm Code](https://github.com/ogchallenge/ogc/releases/download/ogc-2025-assets/2025_algorithms_uc801uc7acuc801uc18c_v1.0.0.zip)
 
 ## 300
 

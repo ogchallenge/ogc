@@ -33,6 +33,14 @@
       }
     },
     {
+      "id": "preliminary-algorithms",
+      "file": "preliminary-algorithms.f0118a57a6.md",
+      "title": {
+        "en": "Preliminary Algorithm Code",
+        "ko": "예선 알고리즘 코드"
+      }
+    },
+    {
       "id": "final-notices",
       "file": "final-notices.340b1d2ef8.md",
       "title": {
@@ -100,7 +108,8 @@
       },
       "items": [
         "preliminary-results",
-        "preliminary-reports"
+        "preliminary-reports",
+        "preliminary-algorithms"
       ]
     },
     {

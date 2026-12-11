@@ -1,8 +1,274 @@
 {
   "schema": 1,
   "year": "2026",
-  "updated_at": "2026-12-11T06:38:21.985749+00:00",
+  "updated_at": "2026-12-11T07:41:15.411245+00:00",
   "files": {
+    "algorithms/AmazeAmazeAmaze.zip": {
+      "version": "1.0.0",
+      "sha256": "d45c8a5b718c43fecbbd64c4d92793da47e755cbe144056c73ee6cea482b4c0e",
+      "asset": "2026_algorithms_AmazeAmazeAmaze_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_AmazeAmazeAmaze_v1.0.0.zip"
+    },
+    "algorithms/BONOBONO.zip": {
+      "version": "1.0.0",
+      "sha256": "b0111cb96ec5b314740c2481ce1cd8c326483e05b7cffee3a412ebf4b30ed023",
+      "asset": "2026_algorithms_BONOBONO_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_BONOBONO_v1.0.0.zip"
+    },
+    "algorithms/Baeptima.zip": {
+      "version": "1.0.0",
+      "sha256": "461f73a2cd723bcaf4dad77b745c6cfb070fe3879c0061a1054fc6d5e013ccca",
+      "asset": "2026_algorithms_Baeptima_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_Baeptima_v1.0.0.zip"
+    },
+    "algorithms/BoosilGamja.zip": {
+      "version": "1.0.0",
+      "sha256": "59d998e416e3a48e2de2553e8080138024eaf7a244e228fe2377e6f1814df500",
+      "asset": "2026_algorithms_BoosilGamja_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_BoosilGamja_v1.0.0.zip"
+    },
+    "algorithms/ChatOPT.zip": {
+      "version": "1.0.0",
+      "sha256": "29fd894adfd978727d20a629acaad3cdde2286e262d8afcb837c4744b2046203",
+      "asset": "2026_algorithms_ChatOPT_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_ChatOPT_v1.0.0.zip"
+    },
+    "algorithms/Cook.zip": {
+      "version": "1.0.0",
+      "sha256": "6a3f8e981d202803e6c4977a4c1d08a257e755b93a3fad66283def0ad5384155",
+      "asset": "2026_algorithms_Cook_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_Cook_v1.0.0.zip"
+    },
+    "algorithms/DataNinja.zip": {
+      "version": "1.0.0",
+      "sha256": "09947f292daad6441ddf1f01af2611e17f6fdef58b3fd3dc3f1f7f1b6f00ef00",
+      "asset": "2026_algorithms_DataNinja_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_DataNinja_v1.0.0.zip"
+    },
+    "algorithms/ESI.zip": {
+      "version": "1.0.0",
+      "sha256": "726484a9f31f79e8e774a865381d9368457331a2152c750c946c71cb1b7995bc",
+      "asset": "2026_algorithms_ESI_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_ESI_v1.0.0.zip"
+    },
+    "algorithms/GrandOptima.zip": {
+      "version": "1.0.0",
+      "sha256": "99b8c11df0ffd35b9c8dcb4cecc495603b1a614b25b33d1cb843b56c9f6feb5a",
+      "asset": "2026_algorithms_GrandOptima_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_GrandOptima_v1.0.0.zip"
+    },
+    "algorithms/HermioneL.zip": {
+      "version": "1.0.0",
+      "sha256": "cc6fdfabb8d56d1bc00ac0dfeb213687127046feb15b8a8d527eec87b6739a94",
+      "asset": "2026_algorithms_HermioneL_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_HermioneL_v1.0.0.zip"
+    },
+    "algorithms/Hortons.zip": {
+      "version": "1.0.0",
+      "sha256": "ecaad9ec10e409717f359c903d55797f2e880ced5186222c28028eac256058c5",
+      "asset": "2026_algorithms_Hortons_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_Hortons_v1.0.0.zip"
+    },
+    "algorithms/IISL.zip": {
+      "version": "1.0.0",
+      "sha256": "80ddbdc626cff544f796bbf6f7b1ec8650583276d10b067ed1a8fa1df4e419ca",
+      "asset": "2026_algorithms_IISL_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_IISL_v1.0.0.zip"
+    },
+    "algorithms/IssykCool.zip": {
+      "version": "1.0.0",
+      "sha256": "f89fccc24c0c873ed6ffb6feec66676889c225be57feb0a5731adecef321b1b9",
+      "asset": "2026_algorithms_IssykCool_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_IssykCool_v1.0.0.zip"
+    },
+    "algorithms/Jyang.zip": {
+      "version": "1.0.0",
+      "sha256": "a850c1551361e78463f9c03e343aac2eb04750e592dbf435faf486f8a31c6bfd",
+      "asset": "2026_algorithms_Jyang_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_Jyang_v1.0.0.zip"
+    },
+    "algorithms/LiminalSpace.zip": {
+      "version": "1.0.0",
+      "sha256": "52b117012ce667d959ac937eba9749aecd270af9da81b5f50add456d12320dbf",
+      "asset": "2026_algorithms_LiminalSpace_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_LiminalSpace_v1.0.0.zip"
+    },
+    "algorithms/MSGA.zip": {
+      "version": "1.0.0",
+      "sha256": "8450fc7e507b11e8ace54cd7c5887b87c81f20701dde8c51da193c5aad01f6dd",
+      "asset": "2026_algorithms_MSGA_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_MSGA_v1.0.0.zip"
+    },
+    "algorithms/MSS.zip": {
+      "version": "1.0.0",
+      "sha256": "b3eaa75df85e3a5bd766f46b6dee49e88e3306a7d29e9d63e7fe80b2b2e038ce",
+      "asset": "2026_algorithms_MSS_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_MSS_v1.0.0.zip"
+    },
+    "algorithms/OGiC.zip": {
+      "version": "1.0.0",
+      "sha256": "f96bd567e4d704ca81acf741bd97c97c1e6147997625c3a0e9610157ca423ee8",
+      "asset": "2026_algorithms_OGiC_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_OGiC_v1.0.0.zip"
+    },
+    "algorithms/OPTALL.zip": {
+      "version": "1.0.0",
+      "sha256": "bf57ef5ef540637ff1b118645ba24686faa30b511969cc51fe8066ed352c2c7a",
+      "asset": "2026_algorithms_OPTALL_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_OPTALL_v1.0.0.zip"
+    },
+    "algorithms/OPTLSL.zip": {
+      "version": "1.0.0",
+      "sha256": "876e39f726f0e43281ed5b80713c82cfe649694617f9bec992abd9f8e9276458",
+      "asset": "2026_algorithms_OPTLSL_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_OPTLSL_v1.0.0.zip"
+    },
+    "algorithms/Qampo.zip": {
+      "version": "1.0.0",
+      "sha256": "0c22b5bd9ff18e325a88acd16fdfedb2611bc10ac97f2d108ae4eb758987f99d",
+      "asset": "2026_algorithms_Qampo_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_Qampo_v1.0.0.zip"
+    },
+    "algorithms/Team_name.zip": {
+      "version": "1.0.0",
+      "sha256": "8c595149d80a4d04f762dbf73246d2f7aa1d9683c2cc3886aee4c8283bf56c6c",
+      "asset": "2026_algorithms_Team_name_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_Team_name_v1.0.0.zip"
+    },
+    "algorithms/TheFactoryMustGrow.zip": {
+      "version": "1.0.0",
+      "sha256": "01c87819242f6a59d0b7427d5518926610dd8c86cab92880f56bda9af5da409b",
+      "asset": "2026_algorithms_TheFactoryMustGrow_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_TheFactoryMustGrow_v1.0.0.zip"
+    },
+    "algorithms/Trough.zip": {
+      "version": "1.0.0",
+      "sha256": "755e7ba4acdd6ffe9b5160261e375ad67f65a53e9152f010d527427bfe0afef8",
+      "asset": "2026_algorithms_Trough_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_Trough_v1.0.0.zip"
+    },
+    "algorithms/XYDT.zip": {
+      "version": "1.0.0",
+      "sha256": "228a5d8e76256a9a67ed2694c86076bbae5637f233b292bc3e43c458e5649385",
+      "asset": "2026_algorithms_XYDT_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_XYDT_v1.0.0.zip"
+    },
+    "algorithms/hee.zip": {
+      "version": "1.0.0",
+      "sha256": "a943bd84dd512d1898ac77a16f061ad3d9128952b239ab50ba2c9b240ca8d5d6",
+      "asset": "2026_algorithms_hee_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_hee_v1.0.0.zip"
+    },
+    "algorithms/kgu_mis_21.zip": {
+      "version": "1.0.0",
+      "sha256": "3d74338446ad898e5f0bb6e36a2be51fe1348ea3a03fe448f70eea37f8a88634",
+      "asset": "2026_algorithms_kgu_mis_21_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_kgu_mis_21_v1.0.0.zip"
+    },
+    "algorithms/manggo.zip": {
+      "version": "1.0.0",
+      "sha256": "e9650f82e50d4fe99cd39a65b80e0f42dc5aa22aa875eeac21601a512dc7becb",
+      "asset": "2026_algorithms_manggo_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_manggo_v1.0.0.zip"
+    },
+    "algorithms/newsky.zip": {
+      "version": "1.0.0",
+      "sha256": "cef65d76392e1cd7e1ac64ac8fc5cfe5ed454cf128c0ed38e45718e6f9c3442f",
+      "asset": "2026_algorithms_newsky_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_newsky_v1.0.0.zip"
+    },
+    "algorithms/sungsigyung.zip": {
+      "version": "1.0.0",
+      "sha256": "24725b13460a6bc7373e4d33ece55c2da360fe43b451d647b2bf529e8277fda9",
+      "asset": "2026_algorithms_sungsigyung_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_sungsigyung_v1.0.0.zip"
+    },
+    "algorithms/tishii24.zip": {
+      "version": "1.0.0",
+      "sha256": "fa93fda76535d6a6a5f761e7392750e4a634626bfbda00cd57185e7ee43aff4a",
+      "asset": "2026_algorithms_tishii24_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_tishii24_v1.0.0.zip"
+    },
+    "algorithms/나무늘보.zip": {
+      "version": "1.0.0",
+      "sha256": "e47436198ed147e49dee9af1e17408ece3a7f364b813e38b646a905375b6274c",
+      "asset": "2026_algorithms_ub098ubb34ub298ubcf4_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_ub098ubb34ub298ubcf4_v1.0.0.zip"
+    },
+    "algorithms/무근본바이브코더.zip": {
+      "version": "1.0.0",
+      "sha256": "e9b4c5e25d8746025070c09b85641c33647c031082d032744a6eb84cf2a4ca6e",
+      "asset": "2026_algorithms_ubb34uadfcubcf8ubc14uc774ube0cucf54ub354_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_ubb34uadfcubcf8ubc14uc774ube0cucf54ub354_v1.0.0.zip"
+    },
+    "algorithms/바나나맛우유.zip": {
+      "version": "1.0.0",
+      "sha256": "c2444f52d14ad9b4e8d1a6d13cdba7f33c06f67dbea1c8967642c71e4e5edae6",
+      "asset": "2026_algorithms_ubc14ub098ub098ub9dbuc6b0uc720_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_ubc14ub098ub098ub9dbuc6b0uc720_v1.0.0.zip"
+    },
+    "algorithms/야호.zip": {
+      "version": "1.0.0",
+      "sha256": "0abfb4704b07f2c7cda8ff714377aa9c0fe69f91aff9ab4659ee5116363e735d",
+      "asset": "2026_algorithms_uc57cud638_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_uc57cud638_v1.0.0.zip"
+    },
+    "algorithms/인간계최강자.zip": {
+      "version": "1.0.0",
+      "sha256": "5ddef1c9f1352757d621898bc294f7b7b6ab52b38847267b1a44864137c12fcc",
+      "asset": "2026_algorithms_uc778uac04uacc4ucd5cuac15uc790_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_uc778uac04uacc4ucd5cuac15uc790_v1.0.0.zip"
+    },
+    "algorithms/최대난제.zip": {
+      "version": "1.0.0",
+      "sha256": "71eaa49bd9b9026c05957fd291cf8860f3019bdc50944832a35b262fd99276b9",
+      "asset": "2026_algorithms_ucd5cub300ub09cuc81c_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_ucd5cub300ub09cuc81c_v1.0.0.zip"
+    },
+    "algorithms/최적화야호.zip": {
+      "version": "1.0.0",
+      "sha256": "dfb8bb83b94bfbd048b8b1d1b01d43b7697a273576daf6c1388fdbf04ca707c2",
+      "asset": "2026_algorithms_ucd5cuc801ud654uc57cud638_v1.0.0.zip",
+      "tag": "ogc-2026-assets",
+      "url": "https://github.com/ogchallenge/ogc/releases/download/ogc-2026-assets/2026_algorithms_ucd5cuc801ud654uc57cud638_v1.0.0.zip"
+    },
     "instances/test/final_test.zip": {
       "version": "1.0.0",
       "sha256": "3022068609076c5e6b698e2cd3f038150654546583f47952144fea304912adbc",

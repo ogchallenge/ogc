@@ -595,6 +595,10 @@ def rewrite_release_links_in_markdown(text: str, markdown_rel_dir: str, release_
         encoded_candidates = {quote(candidate, safe="/._-+") for candidate in candidates}
         candidates.update(encoded_candidates)
         candidates.update(unquote(candidate) for candidate in candidates)
+        # macOS 파일명(NFD)과 마크다운 텍스트(NFC)의 한글 정규화 차이를 흡수
+        candidates.update(
+            unicodedata.normalize(form, candidate) for candidate in list(candidates) for form in ("NFC", "NFD")
+        )
 
         for candidate in candidates:
             if candidate:

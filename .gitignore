@@ -71,5 +71,6 @@ release_assets/
 2024/instances/**/*.zip
 2025/algorithms/*.zip
 2025/instances/**/*.zip
+2026/algorithms/*.zip
 2026/instances/**/*.zip
 # <<< OGC release-managed ignore (auto) <<<
