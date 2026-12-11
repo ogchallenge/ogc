@@ -1,4 +1,4 @@
-# 문제 생성 방법
+**다운로드:** [prob_gen.zip](assets/prob_gen.zip) — 생성기 소스(`instance_generator.py`, `prob_gen_app.py` 등)와 가이드(`PROB_GEN_GUIDE.md`, `PROB_GEN_GUIDE_EN.md`) 포함
 
 # 문제 생성기 가이드 — `instance_generator.py` / `prob_gen_app.py`
 
@@ -7,7 +7,6 @@
 - **`instance_generator.py`** — 인스턴스 생성 엔진. Python 함수(`generate_instance`)와 명령줄(CLI)로 사용.
 - **`prob_gen_app.py`** — 위 엔진을 감싼 PyQt6 GUI. 파라미터를 바꿔 가며 생성 결과를 시각적으로 확인하고 baseline 알고리즘을 실행해 볼 수 있음.
 
-**다운로드:** [prob_gen.zip](assets/prob_gen.zip) — 생성기 소스(`instance_generator.py`, `prob_gen_app.py` 등)와 가이드(`PROB_GEN_GUIDE.md`, `PROB_GEN_GUIDE_EN.md`) 포함
 
 
 ---
