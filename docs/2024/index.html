@@ -416,9 +416,22 @@ function navigateToHash(hash) {
             }
         }
 
+        function syncLangFromStorage() {
+            const preferred = getPreferredLang();
+            if (preferred === language) return;
+            setLang(preferred);
+            navigateToHash(window.location.hash.slice(1));
+        }
+
         // 해시 변경 감지
         window.addEventListener('hashchange', () => {
             navigateToHash(window.location.hash.slice(1));
+        });
+
+        window.addEventListener('storage', (event) => {
+            if (event.key === 'ogc_lang') {
+                syncLangFromStorage();
+            }
         });
 
         document.addEventListener('click', (event) => {

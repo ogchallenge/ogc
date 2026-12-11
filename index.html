@@ -21,7 +21,7 @@
     <!-- Year Selector Header -->
     <div class="year-selector-bar">
         <div class="year-selector-container">
-            <a href="/" class="logo-small">OGC</a>
+            <a href="./" class="logo-small" id="logoLink">OGC</a>
             <div class="year-links" id="yearLinks"></div>
             <div class="lang-selector" role="group" aria-label="Language">
                 <button type="button" class="lang-toggle-btn" data-lang="ko">KO</button>
@@ -71,24 +71,30 @@
             return browserLang.startsWith('ko') ? 'ko' : 'en';
         }
 
-        function setLang(lang) {
-            if (!SUPPORTED_LANGS.includes(lang)) return;
-            localStorage.setItem('ogc_lang', lang);
+        function updateLangButtons(lang) {
             document.querySelectorAll('.lang-toggle-btn').forEach((button) => {
                 button.classList.toggle('is-active', button.dataset.lang === lang);
             });
+        }
+
+        function setLang(lang) {
+            if (!SUPPORTED_LANGS.includes(lang)) return;
+            localStorage.setItem('ogc_lang', lang);
+            updateLangButtons(lang);
             // 연도 페이지가 언어 동기화 기능을 가지고 있으면 새로고침 없이 현재 페이지에서 언어만 바꿈
+            let frameHash = '';
             try {
                 const frameWindow = document.getElementById('contentFrame').contentWindow;
                 if (frameWindow && typeof frameWindow.syncLangFromStorage === 'function') {
                     frameWindow.syncLangFromStorage();
                     return;
                 }
+                frameHash = frameWindow ? frameWindow.location.hash : '';
             } catch (e) {
                 // 접근할 수 없으면 아래처럼 다시 불러옴
             }
-            const currentYear = getCurrentYear();
-            loadYear(currentYear);
+            // 동기화 기능이 없으면 보던 페이지(hash)를 유지한 채 다시 불러옴
+            loadYear(getCurrentYear(), { force: true, frameHash });
         }
 
         // Get current year from URL hash or localStorage
@@ -106,19 +112,25 @@
         }
 
         // Update iframe and active state
-        function loadYear(year) {
+        let loadedYear = null;
+
+        function loadYear(year, options = {}) {
             if (!AVAILABLE_YEARS.includes(year)) {
                 year = getLatestAvailableYear();
             }
+            if (year === loadedYear && !options.force) return;
+            loadedYear = year;
 
-            // Update URL hash
-            window.location.hash = year;
+            // Update URL hash (hashchange 핸들러는 loadedYear가 같으면 무시)
+            if (window.location.hash.slice(1) !== year) {
+                window.location.hash = year;
+            }
 
             // Save preference
             localStorage.setItem('ogc_year', year);
 
             const iframe = document.getElementById('contentFrame');
-            iframe.src = `${year}/?v=${Date.now()}`;
+            iframe.src = `${year}/?v=${Date.now()}${options.frameHash || ''}`;
 
             // Update active link
             document.querySelectorAll('.year-link').forEach((link) => {
@@ -135,10 +147,15 @@
         renderYearLinks();
         bindYearLinkEvents();
 
-        // Load initial year
-        const initialYear = getCurrentYear();
-        loadYear(initialYear);
-        setLang(getPreferredLang());
+        // OGC 로고: 항상 가장 최신 연도로 이동
+        document.getElementById('logoLink').addEventListener('click', (e) => {
+            e.preventDefault();
+            loadYear(getLatestAvailableYear());
+        });
+
+        // Load initial year (연도 페이지는 로드 시 localStorage의 언어를 읽으므로 버튼 상태만 맞춤)
+        updateLangButtons(getPreferredLang());
+        loadYear(getCurrentYear());
 
         document.querySelectorAll('.lang-toggle-btn').forEach((button) => {
             button.addEventListener('click', () => {
